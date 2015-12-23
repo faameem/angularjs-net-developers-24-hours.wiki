@@ -1,0 +1,47 @@
+* Introducing Modern Front-End Development
+
+*** CSS Preprocessors
++ [[http://sass-lang.com/][SASS (Syntactically Awesome Style Sheets)]]
++ [[http://lesscss.org/][LESS (Bootstrap uses this)]]
+
+*** Testable Code
+
+Listing 1.1 Antiquated Front-End Code: jQuery
+#+BEGIN_EXAMPLE
+ 1:  <-- old.html -->
+ 2:  <div>
+ 3:    <input type='button' id='myAwesomeButton'></input>
+ 4:  </div>
+ 5:
+ 6:  // old.js
+ 7:  $(document).ready(function() {
+ 8:    $('#myAwesomeButton').click(function() {
+ 9:      //something cool!
+10:    });
+11:  });
+#+END_EXAMPLE
+
+Listing 1.2 Modern Front-End Code: AngularJS
+#+BEGIN_EXAMPLE
+ 1:  <-- new.html -->
+ 2:  <div ng-app='app'>
+ 3:    <div ng-controller='myController as vm'>
+ 4:      <input type='button' ng-click='vm.doSomethingAwesome()'></input>
+ 5:    </div>
+ 6:  </div>
+ 7:
+ 8:  // new.js
+ 9:  angular.module('app', [])
+10:   .controller('myController', function(){
+11:     var vm = this;
+12:     vm.doSomethingAwesome = function(){
+13:       //something awesome!
+14:     }
+15:   });
+#+END_EXAMPLE
+Because the code doesn’t reference the DOM, you can write unit tests that execute just the JavaScript code without any need for a browser, making your code much more testable.
+
+*** Options for Front-End Development
++ Backbone.js - lightweight
++ Ember.js - heavyweight
++ AngularJS - middle ground
