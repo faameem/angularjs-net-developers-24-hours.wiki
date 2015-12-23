@@ -1,7 +1,7 @@
 * Presenting JavaScript Patterns
 
 *** Five JavaScript Tips and Tricks
-*JavaScript is loosely typed*
+*(1) JavaScript is loosely typed*
 #+BEGIN_EXAMPLE
 function lunch()
 {
@@ -15,7 +15,7 @@ function makeReservation(numOfPeople)
 }
 #+END_EXAMPLE
 
-*Functions are just objects*
+*(2) Functions are just objects*
 #+BEGIN_EXAMPLE
 function orderLunch(cleanFn)
 {
@@ -32,11 +32,11 @@ function cleanUp()
 orderLunch(cleanUp);
 #+END_EXAMPLE
 
-*JavaScript uses function scoping instead of block scoping*
+*(3) JavaScript uses function scoping instead of block scoping*
 
 Combining this with the information about nested functions discussed previously means that nested functions have access to variables declared in parent functions.
 
-*Equality and ===*
+*(4) Equality and ===*
 #+BEGIN_EXAMPLE
 if(0 == '0'){ // evaluates as true!
   // do something
@@ -47,7 +47,7 @@ if(0 === '0'){ // evaluates as false!
 #+END_EXAMPLE
 Double equals converts types on the fly to see whether they’re equal. Triple equals, however, uses strict equality comparison. Not using double equals is a good idea.
 
-*Function overloading isn’t really a thing*
+*(5) Function overloading isn’t really a thing*
 #+BEGIN_EXAMPLE
 function makeReservation(restaurantName, numOfPeople){
   if(!numOfPeople){
