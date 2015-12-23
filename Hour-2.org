@@ -59,3 +59,4 @@ function makeReservation(restaurantName, numOfPeople){
 JavaScript is a little closer to the optional parameters example because in JavaScript, all parameters are optional. You don’t have to pass anything into makeReservation, and the parameters will be undefined. If you pass in more arguments than the function is expecting, they’re just ignored.
 To give yourself the flexibility of a default parameter or overloaded function, just check whether the parameter is undefined, and if so, assign it to your default value.
 
+*** Closure
