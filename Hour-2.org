@@ -60,3 +60,18 @@ JavaScript is a little closer to the optional parameters example because in Java
 To give yourself the flexibility of a default parameter or overloaded function, just check whether the parameter is undefined, and if so, assign it to your default value.
 
 *** Closure
+
+An inner function has access to variables declared in an outer function, even after the outer function has returned. As you’ll see in a bit, this is what allows JavaScript to use the concepts of private and public member variables that is in C#.
+#+BEGIN_EXAMPLE
+ 1:  function makeReservation(name){
+ 2:    var restaurantName = name;
+ 3:    function displayRestaurantName(){
+ 4:      alert(restaurantName);
+ 5:    }
+ 6:    return displayRestaurantName;
+ 7:  }
+ 8:
+ 9:  var reserve = makeReservation('Blackwood');
+10:  reserve();
+#+END_EXAMPLE
+Closures also exist in C#, but instead of inner functions, you have anonymous methods. Other than that, though, the idea is similar. The anonymous method has access to variables defined in the parent method.
