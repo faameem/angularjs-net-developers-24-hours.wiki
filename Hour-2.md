@@ -1,1 +1,0 @@
-# Presenting JavaScript Patterns

@@ -1,0 +1,59 @@
+* Presenting JavaScript Patterns
+
+** Five JavaScript Tips and Tricks
+*** JavaScript is loosely typed
+#+BEGIN_EXAMPLE
+function lunch()
+{
+  var numOfPeople = "five";
+  makeReservation(numOfPeople);
+}
+function makeReservation(numOfPeople)
+{
+  //method to make a restaurant reservation
+  //numOfPeople can be anything
+}
+#+END_EXAMPLE
+
+*** Functions are just objects.
+#+BEGIN_EXAMPLE
+function orderLunch(cleanFn)
+{
+  function eatLunch(){
+    alert('eating!');
+  }
+  eatLunch();
+  cleanFn();
+};
+function cleanUp()
+{
+  alert('cleaning!');
+}
+orderLunch(cleanUp);
+#+END_EXAMPLE
+
+*** JavaScript uses function scoping instead of block scoping
+Combining this with the information about nested functions discussed previously means that nested functions have access to variables declared in parent functions.
+
+** Equality and ===
+#+BEGIN_EXAMPLE
+if(0 == '0'){ // evaluates as true!
+  // do something
+}
+if(0 === '0'){ // evaluates as false!
+  // do something else
+}
+#+END_EXAMPLE
+Double equals converts types on the fly to see whether they’re equal. Triple equals, however, uses strict equality comparison. Not using double equals is a good idea.
+
+*** Function overloading isn’t really a thing
+#+BEGIN_EXAMPLE
+function makeReservation(restaurantName, numOfPeople){
+  if(!numOfPeople){
+    numOfPeople = 2;
+  }
+  //make reservation in here
+}
+#+END_EXAMPLE
+JavaScript is a little closer to the optional parameters example because in JavaScript, all parameters are optional. You don’t have to pass anything into makeReservation, and the parameters will be undefined. If you pass in more arguments than the function is expecting, they’re just ignored.
+To give yourself the flexibility of a default parameter or overloaded function, just check whether the parameter is undefined, and if so, assign it to your default value.
