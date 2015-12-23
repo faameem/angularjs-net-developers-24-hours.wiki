@@ -61,7 +61,7 @@ To give yourself the flexibility of a default parameter or overloaded function, 
 
 *** Closure
 
-An inner function has access to variables declared in an outer function, even after the outer function has returned. As you’ll see in a bit, this is what allows JavaScript to use the concepts of private and public member variables that is in C#.
+An inner function has access to variables declared in an outer function, even after the outer function has returned. This is what allows JavaScript to use the concepts of private and public member variables that is in C#.
 #+BEGIN_EXAMPLE
  1:  function makeReservation(name){
  2:    var restaurantName = name;
