@@ -109,3 +109,14 @@ Just like C#, you can use private and public methods and properties in JavaScrip
 Starting at the top, you see a variable set to a function. Let’s ignore what’s in that function for a second. If you head down to the closing brace of that function, you’ll see two parentheses, invoking that function. This is what’s known as a self-invoking function. The value of orderLunch is set to the return value of the function. orderLunch is now essentially a singleton. There is only one instance of orderLunch. You could also remove those parentheses at the end of the function, use the new keyword to create a new instance of orderLunch, and assign it to another variable. You could do that as many times as you wanted to create multiple instances of that object. This mechanism allows orderLunch to behave a lot like the classes you’re familiar with in .NET.
 
 The return statement at the top of the outer function is effectively exposing those two object properties as public methods. Notice the role closures play in this. Even though the outer function has returned, the orderLunch object still has access to objects and properties inside of it.
+
+***IIFE (immediately invoked function expression)
+Variables in JavaScript are scoped to the function in which they were created. So, as long as you can stuff all of your variables inside of a function, you can avoid global scope pollution. That function still needs to be called, though, to run your code. You can accomplish this by using an IIFE, or an immediately invoked function expression.
+As mentioned earlier, functions are just objects that can also be invoked. One of the ways in which a function can be invoked is with the use of parentheses.
+You can’t just plop parentheses at the end of a function declaration, though, because a f-unction declaration is a statement, not an expression. You can turn a function declaration into an expression by wrapping the entire function in parentheses.
+#+BEGIN_EXAMPLE
+(function(){
+  //put your code in here
+  //to avoid pollution!
+})();
+#+END_EXAMPLE
