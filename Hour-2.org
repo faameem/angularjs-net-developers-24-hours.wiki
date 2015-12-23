@@ -110,7 +110,7 @@ Starting at the top, you see a variable set to a function. Let’s ignore what�
 
 The return statement at the top of the outer function is effectively exposing those two object properties as public methods. Notice the role closures play in this. Even though the outer function has returned, the orderLunch object still has access to objects and properties inside of it.
 
-***IIFE (immediately invoked function expression)
+*** IIFE (immediately invoked function expression)
 Variables in JavaScript are scoped to the function in which they were created. So, as long as you can stuff all of your variables inside of a function, you can avoid global scope pollution. That function still needs to be called, though, to run your code. You can accomplish this by using an IIFE, or an immediately invoked function expression.
 As mentioned earlier, functions are just objects that can also be invoked. One of the ways in which a function can be invoked is with the use of parentheses.
 You can’t just plop parentheses at the end of a function declaration, though, because a f-unction declaration is a statement, not an expression. You can turn a function declaration into an expression by wrapping the entire function in parentheses.
