@@ -41,7 +41,11 @@ Listing 1.2 Modern Front-End Code: AngularJS
 #+END_EXAMPLE
 Because the code doesn’t reference the DOM, you can write unit tests that execute just the JavaScript code without any need for a browser, making your code much more testable.
 
-*** Options for Front-End Development [[http://todomvc.com/][Helping you select an MV* framework]]
+*** Options for Front-End Development
+[[http://todomvc.com/][Helping you select an MV* framework]]
 + Backbone.js - lightweight
 + Ember.js - heavyweight
-+ AngularJS - middle ground - support by Google - AngularJS 2 coming soon - write mobile apps using [[ http://ionicframework.com/][ionic]]
++ AngularJS - middle ground - support by Google - AngularJS 2 coming soon
+
+Ionic is a front-end framework that provides an SDK to help developers write mobile applications. 
+Check out more here: [[http://ionicframework.com/]]
