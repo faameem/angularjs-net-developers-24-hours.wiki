@@ -145,3 +145,11 @@ Listing 2.5 Synchronous Call with Promises Using then
   7:  }
 #+END_EXAMPLE
 
+*** Pub/Sub
+In general, all your code should consist of small chunks or components that focus on doing one thing really well. These small chunks should operate as independently as possible, because it helps maintainability when you’re able to change a component without affecting any others. This is known as decoupling or loosely coupled code.
+
+When you have multiple, independently operating components making up a bigger application, one of the challenges you run into is that of communication between those components.
+
+You can also use events to communicate between different parts of your code. .NET events and delegates use Pub/Sub.
+
+
