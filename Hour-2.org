@@ -120,3 +120,28 @@ You can’t just plop parentheses at the end of a function declaration, though, 
   //to avoid pollution!
 })();
 #+END_EXAMPLE
+
+*** Promises
+Angular’s promises are based on the Q library, which was written by Kris Kowal.
+Listing 2.4 Synchronous Call with Promises Using success and error
+#+BEGIN_EXAMPLE
+1:  function haveLunch(){
+  2:    waitForFood().success(function(){
+  3:      eat();
+  4:    }).error(function(){
+  5:      //show an error.
+  6:      //maybe the kitchen messed up the order?
+  7:    });
+  8:  }
+#+END_EXAMPLE
+Listing 2.5 Synchronous Call with Promises Using then
+#+BEGIN_EXAMPLE
+ 1:  function haveLunch(){
+  2:    waitForFood().then(function(){
+  3:      eat();
+  4:    }, function(){
+  5:      //show an error.
+  6:    });
+  7:  }
+#+END_EXAMPLE
+
