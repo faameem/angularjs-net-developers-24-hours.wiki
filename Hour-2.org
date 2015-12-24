@@ -120,8 +120,9 @@ You can’t just plop parentheses at the end of a function declaration, though, 
   //to avoid pollution!
 })();
 #+END_EXAMPLE
-In this first example, I am using it in the global scope to keep all my variables local to the anonymous function, and thus outside the global scope where variables can shadow (block) other already-defined variables with the same name (probably from an included library or framework). All of my code for the application will start in the IIFE: #+BEGIN_EXAMPLE
- // All the code is wrapped in the IIFE​ 
+
+#+BEGIN_EXAMPLE
+// All the code is wrapped in the IIFE​ 
 (function () { 
  ​var firstName = “Richard”; 
   function init () { 
@@ -135,6 +136,8 @@ In this first example, I am using it in the global scope to keep all my variable
  } 
  ​// Start the application  init (); }) (); 
 #+END_EXAMPLE
+
+Above IIFE is used in the global scope to keep all variables local to the anonymous function, and thus outside the global scope where variables can shadow (block) other already-defined variables with the same name (probably from an included library or framework). All of the code for the application will start in the IIFE.
 Note that you can also pass jQuery or any other object or variable via the parameter (the last 2 parentheses). 
 *** Promises
 Angular’s promises are based on the Q library, which was written by Kris Kowal.
